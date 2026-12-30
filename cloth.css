@@ -1,0 +1,789 @@
+:root {
+  /* Backgrounds */
+  --bg-main: #FFF8FA;
+  --bg-card: #FFFFFF;
+  --bg-soft-pink: #F9E5EE;
+  /* Brand */
+  --brand-primary: #D63384;
+  --brand-hover: #AD2165;
+  /* Typography */
+  --text-primary: #252129;
+  --text-secondary: #5F565D;
+  --text-on-brand: #FFFFFF;
+  /* Borders */
+  --border-color: #E9C7D6;
+  /* Status */
+  --success: #237A57;
+  --sale: #AD2165;
+  /* Effects */
+  --card-radius: 12px;
+  --button-radius: 8px;
+  --transition: 0.25s ease;
+}
+* 
+{
+   font-family: "Poppins", sans-serif;
+   margin: 0px;
+   padding: 0px;
+   box-sizing: border-box;
+   outline: none;
+   border: none;
+   text-decoration: none;
+   text-transform: capitalize;
+   transition: all .2s linear;
+}
+html
+{
+font-size: 62.5%;
+overflow-x: hidden;
+scroll-behavior: smooth;
+scroll-padding-top: 7rem;
+}
+body{
+  background: var(--bg-main);
+}
+/* header */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 65px;
+    margin: 0;
+    padding: 0 20px;
+    background: var(--bg-main);
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+} 
+.logo{
+    font-size: 22px;
+    color: #D63384;
+}
+nav{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding: 14px 20px;
+  gap: 25px;   
+}
+nav a{
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+    border-bottom: 2px solid transparent;
+    color: black;
+}
+nav a:hover{
+    color: #D63384;
+    border-bottom-color: #D63384;
+}
+.icons{
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+.icons i{
+    font-size: 20px;
+    transition: color 0.3s; 
+}
+.icons i:hover{
+    color: #D63384;
+}
+header .search-form {
+    position: absolute;
+    top: 110%;
+    right: -110%;
+    width: 35rem;
+    height: 5rem;
+    background: #fff;
+    border: 1px solid var(--border-color);
+    border-radius: .5rem;
+    display: flex;
+    align-items: center;
+    box-shadow: var(--box-shadow);
+    overflow: hidden;
+}
+header .search-form input
+{
+height: 100%;
+width: 100%;
+background: none;
+text-transform: none;
+font-size: 1.6rem;
+color: var(--black);
+padding: 0 1.5rem;
+}
+header .search-form label
+{
+font-size: 2.2rem;
+padding-right: 1.5rem;
+color: var(--black);
+cursor: pointer;
+}
+header .search-form label:hover
+{
+color: var(--green);
+}
+header .search-form.active {
+    right: 2rem;
+}
+/* Login Panel */
+.form-section {
+    position: fixed;
+    top: 75px;
+    right: -450px;
+    width: 420px;
+    max-width: calc(100% - 30px);
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 8px 25px rgba(100, 50, 75, 0.15);
+    z-index: 1100;
+    visibility: hidden;
+}
+
+.form-section.active {
+    right: 20px;
+    visibility: visible;
+}
+.form-tabs {
+    display: flex;
+    background: var(--bg-soft-pink);
+    border-radius: 8px;
+    padding: 5px;
+    margin-bottom: 25px;
+}
+.tab {
+    width: 50%;
+    padding: 11px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 6px;
+}
+.tab.active {
+    background: var(--brand-primary);
+    color: white;
+}
+form h2 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+.form-subtitle {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 22px;
+}
+form label {
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    margin: 14px 0 7px;
+}
+.input-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+    padding: 0 12px;
+}
+.input-box i {
+    color: var(--brand-primary);
+    font-size: 14px;
+}
+.input-box input {
+    width: 100%;
+    padding: 13px 10px;
+    border: none;
+    outline: none;
+    font-size: 12px;
+    background: transparent;
+}
+.forgot {
+    text-align: right;
+    margin: 12px 0 20px;
+}
+.forgot a,
+.switch-text a {
+    color: var(--brand-primary);
+    font-size: 12px;
+    text-decoration: none;
+}
+.submit-btn {
+    width: 100%;
+    padding: 13px;
+    background: var(--brand-primary);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    cursor: pointer;
+}
+.submit-btn:hover {
+    background: var(--brand-hover);
+}
+.switch-text {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 20px;
+}
+.hidden {
+    display: none;
+}
+/* sidebar */
+.clothing-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 20px;
+}
+.sidebar h2 {
+    margin-bottom: 25px;
+}
+.category-group {
+    margin-top: 10px;
+}
+.clothing-layout .sidebar {
+    position: fixed;
+    top: 65px; /* Header ke neeche */
+    left: 20px;
+    width: 230px;
+    height: calc(100vh - 85px);
+    overflow-y: auto;
+    background: #FFFFFF;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 20px;
+    z-index: 100;
+}
+.clothing-layout .clothing-content {
+    width: calc(100% - 255px);
+    margin-left: 255px;
+    min-width: 0;
+
+}
+.clothing-layout .sidebar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.clothing-layout .sidebar li {
+    margin-bottom: 8px;
+}
+.clothing-layout .sidebar a {
+    display: block;
+    padding: 10px;
+    color: #5F565D;
+    text-decoration: none;
+    border-radius: 6px;
+}
+.clothing-layout .sidebar a:hover {
+    background: #F9E5EE;
+    color: #D63384;
+}
+.category-group {
+    margin-bottom: 12px;
+}
+.category-toggle {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 10px;
+    background: transparent;
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: left;
+}
+.category-toggle:hover,
+.category-toggle.active {
+    background: var(--bg-soft-pink);
+    color: var(--brand-primary);
+    border-radius: 6px;
+}
+.category-toggle i {
+    font-size: 11px;
+}
+.category-toggle.active i {
+    transform: rotate(180deg);
+}
+.submenu {
+    display: none;
+    list-style: none;
+    padding-left: 12px;
+}
+.submenu.active {
+    display: block;
+}
+.submenu li a {
+    font-size: 12px;
+}
+.clothing-layout .banner {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+.clothing-layout .banner img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+/* sidebar end */
+/* clothing section */
+.Categories {
+    width: 100%;
+    overflow: hidden;
+    margin-top: 20px;
+}
+.fashion {
+    display: flex;
+    gap: 16px;
+    width: max-content;
+    animation: slideImages 12s linear infinite;
+}
+.cards {
+    flex: 0 0 220px;
+    min-width: 0;
+    padding: 10px;
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    text-align: center;
+}
+.image-box {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+.image-box img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.cards h1 {
+    font-size: 18px;
+    margin-top: 12px;
+}
+@keyframes slideImages {
+    to {
+        transform: translateX(-50%);
+    }
+}
+/* Categories */
+.category {
+    width: calc(100% - 255px);
+    margin-left: 255px;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px 16px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.product {
+    min-width: 0;
+    background: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #F2E1E9;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(100, 50, 75, 0.12);
+}
+.product-image {
+    position: relative;
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    background: #F9E5EE;
+}
+.product-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+.product:hover .product-image img {
+    transform: scale(1.04);
+}
+.product-info {
+    padding: 12px;
+}
+.product-info p {
+    color: #92717F;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 7px;
+}
+.product-info h3 {
+    color: #252129;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+.price {
+    color: #D63384;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.old-price {
+    color: #999;
+    font-size: 12px;
+    font-weight: 400;
+    text-decoration: line-through;
+    margin-left: 7px;
+}
+.product-info .btn {
+    display: block;
+    width: 100%;
+    padding: 9px 6px;
+    text-align: center;
+    background: #D63384;
+    color: white;
+    border: 1px solid #D63384;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.product-info .btn:hover {
+    background: #AD2165;
+    border-color: #AD2165;
+}
+
+/* =================================
+   RESPONSIVE DESIGN - CLOTHING PAGE
+================================= */
+
+/* Tablets and small laptops */
+@media (max-width: 900px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px 25px;
+    }
+
+    header .logo {
+        font-size: 28px;
+    }
+
+    header nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .icons {
+        margin-left: auto;
+        gap: 18px;
+    }
+
+    .clothing-layout {
+        display: flex;
+        gap: 18px;
+        padding: 20px;
+    }
+
+    .sidebar {
+        width: 190px;
+        flex-shrink: 0;
+    }
+
+    .clothing-content {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .banner img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .fashion {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+
+    .cards h1 {
+        font-size: 17px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .product-image img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .product-info h3 {
+        font-size: 15px;
+    }
+}
+
+
+/* Mobile devices */
+@media (max-width: 600px) {
+
+    /* Header */
+    header {
+        padding: 15px;
+        gap: 12px;
+        justify-content: space-between;
+    }
+
+    header .logo {
+        font-size: 25px;
+    }
+
+    header nav {
+        gap: 12px;
+        padding: 10px 0;
+    }
+
+    header nav a {
+        font-size: 12px;
+    }
+
+    .icons {
+        gap: 13px;
+        font-size: 16px;
+    }
+
+    .search-form {
+        width: 100%;
+    }
+
+    .form-section {
+        width: 90%;
+        max-width: 350px;
+        right: 5%;
+    }
+
+    /* Clothing layout */
+    .clothing-layout {
+        flex-direction: column;
+        padding: 12px;
+        gap: 15px;
+    }
+
+    .sidebar {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px;
+    }
+
+    .sidebar h2 {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
+    .category-group {
+        width: 100%;
+    }
+
+    .category-toggle {
+        width: 100%;
+        text-align: left;
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .clothing-content {
+        width: 100%;
+    }
+
+    /* Banner */
+    .banner img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: cover;
+    }
+
+    /* Category cards */
+    .Categories {
+        padding: 15px 0;
+    }
+
+    .fashion {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .cards {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .image-box {
+        width: 100%;
+        height: 170px;
+        overflow: hidden;
+    }
+
+    .image-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .cards h1 {
+        font-size: 15px;
+        text-align: center;
+        margin: 8px 0;
+    }
+
+    /* Product section */
+    .category {
+        padding: 15px 12px;
+    }
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 12px;
+    }
+
+    .product {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .product-image {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .product-image img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .product-info {
+        padding: 10px 5px;
+    }
+
+    .product-info h3 {
+        font-size: 13px;
+        line-height: 1.4;
+        margin: 5px 0 8px;
+    }
+
+    .price {
+        font-size: 13px;
+    }
+
+    .old-price {
+        font-size: 11px;
+    }
+
+    .product-info .btn {
+        display: block;
+        text-align: center;
+        font-size: 11px;
+        padding: 9px 5px;
+    }
+}
+
+
+/* Very small mobile devices */
+@media (max-width: 380px) {
+
+    header {
+        padding: 12px;
+    }
+
+    header .logo {
+        font-size: 22px;
+    }
+
+    header nav {
+        gap: 9px;
+    }
+
+    header nav a {
+        font-size: 10px;
+    }
+
+    .icons {
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .fashion {
+        gap: 10px;
+    }
+
+    .image-box {
+        height: 145px;
+    }
+
+    .cards h1 {
+        font-size: 13px;
+    }
+
+    .product-grid {
+        gap: 15px 8px;
+    }
+
+    .product-image img {
+        height: 180px;
+    }
+
+    .product-info h3 {
+        font-size: 12px;
+    }
+
+    .price {
+        font-size: 12px;
+    }
+
+    .product-info .btn {
+        font-size: 10px;
+    }
+}
+
+
+/* Prevent horizontal scrolling */
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}

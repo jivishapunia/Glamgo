@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlamGo | Yor Style, Your Story</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+<header>
+    <div class="head"> YOUR STYLE, YOUR RULES ✨ &nbsp|&nbsp DISCOVER THE LATEST TRENDS</div>
+    <div class="content">
+    <h2 class="logo">GlamGo</h2>
+    <form class="search-box" action="search.html" method="get">
+    <input type="search" name="q" placeholder="Search your style...">
+    <button type="submit" aria-label="Search">
+        <i class="fa-solid fa-magnifying-glass"></i></button>
+    </form>
+         <div class="icons">
+            <i class="fa-regular fa-user" id="login-btn"></i>
+            <i class="fa-regular fa-heart"></i>
+            <i class="fa-solid fa fa-shopping-cart"></i>
+        </div>
+   <section class="form-section" id="login-panel">
+    <div class="form-tabs">
+        <button class="tab active" id="loginTab" type="button">Login</button>
+        <button class="tab" id="signupTab" type="button">Sign Up</button>
+    </div>
+    <form id="loginForm">
+        <h2>Welcome Back!</h2>
+        <p class="form-subtitle">Login to your GlamGo account</p>
+        <label>Email Address</label>
+        <div class="input-box">
+            <i class="fa-regular fa-envelope"></i>
+            <input type="email" placeholder="Enter your email" required>
+        </div>
+        <label>Password</label>
+        <div class="input-box">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" placeholder="Enter your password" required>
+        </div>
+        <div class="forgot">
+            <a href="#">Forgot Password?</a>
+        </div>
+        <button type="submit" class="submit-btn">Login</button>
+        <p class="switch-text">
+            Don't have an account?
+            <a href="#" id="goSignup">Sign Up</a>
+        </p>
+    </form>
+</section>
+</div>
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="new.html"> NEW IN</a>
+        <a href="cloth.html">SHOP</a>
+        <a href="account.html">ACCOUNT</a>
+    </nav>
+</header>
+<main>
+    <!-- Banner -->
+    <section class="container">
+        <div class="hero">
+            <h3>New season, new energy</h3>
+            <h2>Your Style,<br>Your <span>Story.</span></h2>
+            <p>Discover outfits that feel like you. From everydayessentials to statement pieces, 
+                find your nextfavourite look at GlamGo.</p>
+            <a href="new-arrivals.html" class="btn">SHOP NEW ARRIVALS &nbsp; →</a>
+        </div>
+    </section>
+    <!-- Categories -->
+<section class="categories">
+    <div class="category">
+    <h1>Shop by Category</h1>
+    <p>A little something forevery version of you.</p>
+    </div>
+     <div class="fashion"> 
+        <div class="cards">
+        <img src="images/shirt.jpg" alt="Tops & Shirts">
+        <h1>Tops & Shirts</h1>
+        <a href="#">Explore Collection →</a>
+    </div>
+    <div class="cards">
+        <img src="images/dress.jpg" alt="Dresses">
+        <h1>Dresses</h1>
+        <a href="#">Explore Collection →</a>
+    </div>
+    <div class="cards">
+        <img src="images/co-ord sets.jpg" alt="Co-ord Sets">
+        <h1>Co-ord Sets</h1>
+        <a href="#">Explore Collection →</a>
+    </div>
+    <div class="cards">
+        <img src="images/accesories.jpg" alt="Accessories">
+        <h1>Accessories</h1>
+        <a href="#">Explore Collection →</a>
+    </div>
+    </div>
+</section>
+<!-- Trending -->
+<section class="trends">
+   <div class="trending">
+    <h1>Trending Now</h1>
+    <p>The pieces everyone's adding to their wishlist</p>
+   </div>
+   <div class="products">
+    <div class="product-card">
+        <div class="product">
+        <img src="images/outfit.jpg" alt="Women's Everyday Outfit">
+        </div>
+        <div class="product-info">
+            <h2>Everyday Chic Top</h2>
+            <p class="price">₹899<span class="old-price">₹1,499</span></p>
+        </div>
+    </div>
+    <div class="product-card">
+        <div class="product">
+            <span class="tag">NEW IN</span>
+            <button class="wishlist" aria-label="Add to wishlist">
+            <i class="fa-regular fa-heart"></i></button>
+            <img src="images/gown.jpg" alt="Women's Dress">
+        </div>
+        <div class="product-info">
+            <h2>Elegant Red Dress</h2>
+            <p class="price">₹2,499</p>
+        </div>
+    </div>
+    <div class="product-card">
+        <div class="product">
+            <span class="tag">BESTSELLER</span>
+            <button class="wishlist" aria-label="Add to wishlist">
+            <i class="fa-regular fa-heart"></i></button>
+            <img src="images/casual.jpg" alt="Women's Casual Fashion">
+        </div>
+        <div class="product-info">
+            <h2>Casual White Dress</h2>
+            <p class="price">₹1,799</p>
+        </div>
+    </div>
+    <div class="product-card">
+        <div class="product">
+            <button class="wishlist" aria-label="Add to wishlist">
+            <i class="fa-regular fa-heart"></i></button>
+            <img src="images/handbag.jpg" alt="Women's Handbag">
+        </div>
+        <div class="product-info">
+            <h2>Classic Handbag</h2>
+            <p class="price">₹799 <span class="old-price">₹999</span></p>
+        </div>
+    </div>
+</div>
+<a href="#" class="trend">EXPLORE ALL STYLES</a>
+</section>
+<!-- Promotional banner -->
+<section class="promo">
+   <span>YOUR NEXT FAVOURITE LOOK</span> 
+   <h2>Made for your Main Character Era</h2>
+   <p>Fresh fits. Pretty details. All the confidence.</p>
+   <a href="#" class="btn">DISCOVER THE EDIT →</a>
+</section>
+<!-- payment -->
+ <section class="payment">
+     <div class="pay">
+        <div class="method">
+        <i class="fa-solid fa-truck-fast"></i>
+        <h2>Delivery Information</h2>
+        <p>Find delivery details and estimated timelines.</p>
+        </div>
+        <div class="method">
+        <i class="fa-solid fa-lock"></i> 
+        <h2>Payment Information</h2>
+        <p>Learn about available payment methods.</p>
+        </div>
+        <div class="method">
+        <i class="fa-solid fa-arrow-rotate-left"></i>
+        <h2>Return & Exchanges</h2>
+        <p>Read our return and exchange guidelines.</p>
+        </div>
+     </div>
+ </section>
+ <section class="news">
+    <h1>A Little Glam in Your Inbox</h1>
+    <p>Discover new drops, style inspiration and more.</p>
+    <div class="form">
+    <input type="text" placeholder="Enter your email address">
+    <a href="#" class="btn">SIGN ME UP</a>
+    </div>
+ </section>
+</main>
+<!-- footer -->
+<footer>
+    <div class="about">
+        <div class="logo"> 
+        GlamGo
+        <p>Your style, your story. Discover fashion
+        and accessories that let your personality shine.</p>
+        <div class="socials">
+            <a href="#"> <i class="fa-brands fa-instagram"></i></a>
+            <a href="#"> <i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="#"> <i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+        </div>
+        <div class="footer-col">
+                <h3>SHOP</h3>
+                <a href="new-arrivals.html">New Arrivals</a>
+                <a href="clothing.html">Clothing</a>
+                <a href="accessories.html">Accessories</a>
+                <a href="sale.html">Sale</a>
+            </div>
+         <div class="footer-col">
+                <h3>HELP</h3>
+                <a href="contact.html">Contact Us</a>
+                <a href="shipping.html">Shipping Information</a>
+                <a href="returns.html">Returns & Exchanges</a>
+                <a href="faq.html">FAQs</a>
+            </div>
+            <div class="footer-col">
+                <h3>ABOUT</h3>
+                <a href="about.html">Our Story</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms & Conditions</a>
+            </div>
+    </div>
+<div class="copyright">© 2026 GlamGo. All rights reserved.</div>
+</footer>
+<script src="JavaScript/script.js"></script>
+</body>
+</html>

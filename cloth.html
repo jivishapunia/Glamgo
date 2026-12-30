@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing | GlamGo</title>
+    <link rel="stylesheet" href="CSS/cloth.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <h1 class="logo">GlamGo</h1>
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="new.html">NEW IN</a>
+        <a href="cloth.html">SHOP</a>
+        <a href="account.html">ACCOUNT</a>
+    </nav>
+
+    <div class="icons">
+        <i class="fa-solid fa-magnifying-glass" id="search-btn"></i>
+        <i class="fa-regular fa-user" id="login-btn"></i>
+        <i class="fa-regular fa-heart"></i>
+        <i class="fa-solid fa fa-shopping-cart"></i>
+    </div>
+
+    <form class="search-form">
+        <input type="search" id="search-box" placeholder="search here........">
+        <label for="search-box" class="fa fa-search"></label>
+    </form>
+
+    <section class="form-section" id="login-panel">
+        <div class="form-tabs">
+            <button class="tab active" id="loginTab" type="button">Login</button>
+            <button class="tab" id="signupTab" type="button">Sign Up</button>
+        </div>
+
+        <form id="loginForm">
+            <h2>Welcome Back!</h2>
+            <p class="form-subtitle">Login to your GlamGo account</p>
+
+            <label>Email Address</label>
+            <div class="input-box">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <label>Password</label>
+            <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" placeholder="Enter your password" required>
+            </div>
+
+            <div class="forgot">
+                <a href="#">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="submit-btn">Login</button>
+
+            <p class="switch-text">
+                Don't have an account?
+                <a href="#" id="goSignup">Sign Up</a>
+            </p>
+        </form>
+    </section>
+</header>
+
+<main>
+    <div class="clothing-layout">
+
+        <aside class="sidebar">
+            <h2>Categories</h2>
+
+            <div class="category-group">
+                <button class="category-toggle" type="button">
+                    Clothing <i class="fa-solid fa-chevron-down"></i>
+                </button>
+            </div>
+
+            <div class="category-group">
+                <button class="category-toggle" type="button">
+                    Accessories <i class="fa-solid fa-chevron-down"></i>
+                </button>
+            </div>
+
+            <div class="category-group">
+                <button class="category-toggle" type="button">
+                    Beauty & Makeup <i class="fa-solid fa-chevron-down"></i>
+                </button>
+            </div>
+
+            <div class="category-group">
+                <button class="category-toggle" type="button">
+                    Shoes & Footwear <i class="fa-solid fa-chevron-down"></i>
+                </button>
+            </div>
+
+            <div class="category-group">
+                <button class="category-toggle" type="button">
+                    Watches <i class="fa-solid fa-chevron-down"></i>
+                </button>
+            </div>
+
+            <div class="category-group">
+                <button class="category-toggle" type="button">
+                    Bags <i class="fa-solid fa-chevron-down"></i>
+                </button>
+            </div>
+        </aside>
+
+        <div class="clothing-content">
+
+            <div class="banner">
+                <img src="images/cloth.jpg" alt="Clothing Banner">
+            </div>
+
+            <section class="Categories">
+                <div class="fashion">
+
+                    <div class="cards">
+                        <div class="image-box">
+                            <img src="images/jean.jpg" alt="Jeans">
+                        </div>
+                        <h1>Jeans</h1>
+                    </div>
+
+                    <div class="cards">
+                        <div class="image-box">
+                            <img src="images/tops.jpg" alt="Tops & Shirts">
+                        </div>
+                        <h1>Tops & Shirts</h1>
+                    </div>
+
+                    <div class="cards">
+                        <div class="image-box">
+                            <img src="images/jumpsuit.jpg" alt="Jumpsuit">
+                        </div>
+                        <h1>Jumpsuit</h1>
+                    </div>
+
+                    <div class="cards">
+                        <div class="image-box">
+                            <img src="images/midi.jpg" alt="Floral Dress">
+                        </div>
+                        <h1>Floral Dress</h1>
+                    </div>
+
+                    <div class="cards">
+                        <div class="image-box">
+                            <img src="images/purse.jpg" alt="Handbags">
+                        </div>
+                        <h1>Handbags</h1>
+                    </div>
+
+                    <div class="cards">
+                        <div class="image-box">
+                            <img src="images/skirt.jpg" alt="Skirts">
+                        </div>
+                        <h1>Skirts</h1>
+                    </div>
+
+                    <div class="cards">
+                        <div class="image-box">
+                            <img src="images/jhumka.jpg" alt="Earrings">
+                        </div>
+                        <h1>Earrings</h1>
+                    </div>
+
+                    <div class="cards">
+                        <div class="image-box">
+                            <img src="images/suit.jpg" alt="Co-ord Sets">
+                        </div>
+                        <h1>Co-ord Sets</h1>
+                    </div>
+
+                    <div class="cards">
+                        <div class="image-box">
+                            <img src="images/jutti3.jpg" alt="Jutti">
+                        </div>
+                        <h1>Jutti</h1>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Clothes -->
+    <section class="category">
+        <div class="product-grid">
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/pwshirt.jpg" alt="Pink Shirt">
+                </div>
+                <div class="product-info">
+                    <h3>Ruffle Sleeve Top</h3>
+                    <div class="price">₹799 <span class="old-price">₹1,099</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/pinkdesigner.jpg" alt="Floral Midi Dress">
+                </div>
+                <div class="product-info">
+                    <h3>Floral Midi Dress</h3>
+                    <div class="price">₹1,299 <span class="old-price">₹1,799</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/purplejumpsuit.jpg" alt="Lavender Co-ord Set">
+                </div>
+                <div class="product-info">
+                    <h3>Lavender Co-ord Set</h3>
+                    <div class="price">₹1,599 <span class="old-price">₹2,199</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/blackskirt.jpg" alt="Black A-Line Midi Dress">
+                </div>
+                <div class="product-info">
+                    <h3>Black A-Line Midi Dress with Sheer Mesh Hem</h3>
+                    <div class="price">₹999 <span class="old-price">₹1,599</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Clothes -->
+    <section class="category">
+        <div class="product-grid">
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/highwaist.jpg" alt="High Waist Jeans">
+                </div>
+                <div class="product-info">
+                    <h3>High-Waist Wide-Leg Blue Denim Jeans</h3>
+                    <div class="price">₹899 <span class="old-price">₹1,599</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/loosejeans.jpg" alt="Loose Jeans">
+                </div>
+                <div class="product-info">
+                    <h3>Loose Fit Denim Jeans</h3>
+                    <div class="price">₹1,299 <span class="old-price">₹1,799</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/bodycon.jpg" alt="Bodycon Dress">
+                </div>
+                <div class="product-info">
+                    <h3>Rust Brown Off-Shoulder Bodycon Midi Dress with White Bow Detail</h3>
+                    <div class="price">₹1,199 <span class="old-price">₹1,799</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/blackfrock.jpg" alt="Black Polka Dot Dress">
+                </div>
+                <div class="product-info">
+                    <h3>Black Polka Dot Halter Neck Fit & Flare Mini Dress</h3>
+                    <div class="price">₹799 <span class="old-price">₹1,299</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Accessories -->
+    <section class="category">
+        <div class="product-grid">
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/bracelet.jpg" alt="Floral Leaf Bracelet">
+                </div>
+                <div class="product-info">
+                    <h3>Gold-Plated Floral Leaf Bracelet with Pink & Purple Crystals</h3>
+                    <div class="price">₹349 <span class="old-price">₹699</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/bracelet2.jpg" alt="Infinity Charm Bracelet">
+                </div>
+                <div class="product-info">
+                    <h3>Silver Infinity Charm Zircon Bracelet with Adjustable Chain</h3>
+                    <div class="price">₹299 <span class="old-price">₹599</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/ring2.jpg" alt="Fashion Ring">
+                </div>
+                <div class="product-info">
+                    <h3>Elegant Fashion Ring</h3>
+                    <div class="price">₹299 <span class="old-price">₹599</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/jhumkaset.jpg" alt="Oxidised Jhumka Earrings">
+                </div>
+                <div class="product-info">
+                    <h3>Heerangan Colourful Oxidised Jhumka Earring Collection (16 Pairs)</h3>
+                    <div class="price">₹299 <span class="old-price">₹599</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Accessories -->
+    <section class="category">
+        <div class="product-grid">
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/neck.jpg" alt="Necklace">
+                </div>
+                <div class="product-info">
+                    <h3>Elegant Gold-Plated Necklace</h3>
+                    <div class="price">₹799 <span class="old-price">₹1,099</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/neck2.jpg" alt="Pendant Necklace">
+                </div>
+                <div class="product-info">
+                    <h3>Stylish Pendant Necklace</h3>
+                    <div class="price">₹1,299 <span class="old-price">₹1,799</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/bangle.jpg" alt="Bangle">
+                </div>
+                <div class="product-info">
+                    <h3>Traditional Designer Bangle</h3>
+                    <div class="price">₹1,599 <span class="old-price">₹2,199</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/ring3.jpg" alt="Blue Crystal Ring">
+                </div>
+                <div class="product-info">
+                    <h3>Silver-Plated Adjustable Heart Blue Crystal Ring with Leaf Design</h3>
+                    <div class="price">₹249 - ₹549</div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Beauty & Makeup -->
+    <section class="category">
+        <div class="product-grid">
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/skin.jpg" alt="Skincare Combo">
+                </div>
+                <div class="product-info">
+                    <h3>Minimalist Skincare Combo</h3>
+                    <div class="price">₹1,200 - ₹1,500</div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/skin1.jpg" alt="Dove Hair Mask">
+                </div>
+                <div class="product-info">
+                    <h3>Dove 10 in 1 Deep Repair Treatment Hair Mask</h3>
+                    <div class="price">₹500 - ₹800</div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/makeup.jpg" alt="Makeup Product">
+                </div>
+                <div class="product-info">
+                    <h3>Everyday Makeup Essential</h3>
+                    <div class="price">₹399 <span class="old-price">₹699</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/makeup1.jpg" alt="Makeup Product">
+                </div>
+                <div class="product-info">
+                    <h3>Beauty Makeup Essential</h3>
+                    <div class="price">₹899 <span class="old-price">₹1,299</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Beauty & Makeup -->
+    <section class="category">
+        <div class="product-grid">
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/deo.jpg" alt="Mamaearth Onion Hair Oil">
+                </div>
+                <div class="product-info">
+                    <h3>Mamaearth Onion Hair Oil for Hair Fall Control (150 ml)</h3>
+                    <div class="price">₹399 - ₹599</div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/deo1.jpg" alt="Eva Deodorant">
+                </div>
+                <div class="product-info">
+                    <h3>Eva Deodorant Body Spray for Women (Fresh, Gold, Secret, Zest)</h3>
+                    <div class="price">₹150 - ₹250</div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/deo2.jpg" alt="Insight Cream Blush">
+                </div>
+                <div class="product-info">
+                    <h3>Insight Creamy Natural Finish Cream Blush</h3>
+                    <div class="price">₹199 <span class="old-price">₹349</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/deo3.jpg" alt="Miss Dior Perfume">
+                </div>
+                <div class="product-info">
+                    <h3>Dior Miss Dior Eau de Parfum</h3>
+                    <div class="price">₹8,500 - ₹14,000</div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footwear -->
+    <section class="category">
+        <div class="product-grid">
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/clog.jpg" alt="Beige Platform Clogs">
+                </div>
+                <div class="product-info">
+                    <h3>Beige Platform Clogs with Cute Charms (Teddy & Butterfly)</h3>
+                    <div class="price">₹499 <span class="old-price">₹899</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/jutti2.jpg" alt="Designer Jutti">
+                </div>
+                <div class="product-info">
+                    <h3>Traditional Embroidered Designer Jutti</h3>
+                    <div class="price">₹1,299 <span class="old-price">₹1,799</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/sandal.jpg" alt="Beige Block Heel Sandals">
+                </div>
+                <div class="product-info">
+                    <h3>Beige Block Heel Woven-Strap Slide Sandals</h3>
+                    <div class="price">₹499 - ₹999</div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/sneak.jpg" alt="Sneakers">
+                </div>
+                <div class="product-info">
+                    <h3>Stylish Casual Sneakers</h3>
+                    <div class="price">₹899 <span class="old-price">₹1,299</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footwear -->
+    <section class="category">
+        <div class="product-grid">
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/sandal1.jpg" alt="White Satin Heels">
+                </div>
+                <div class="product-info">
+                    <h3>White Satin Stiletto Heels with Organza Bow</h3>
+                    <div class="price">₹999 - ₹1,799</div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/jutti.jpg" alt="Designer Jutti">
+                </div>
+                <div class="product-info">
+                    <h3>Elegant Embroidered Traditional Jutti</h3>
+                    <div class="price">₹1,299 <span class="old-price">₹1,799</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/sneak1.jpg" alt="Casual Sneakers">
+                </div>
+                <div class="product-info">
+                    <h3>Trendy Casual Sneakers</h3>
+                    <div class="price">₹1,599 <span class="old-price">₹2,199</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/boot1.jpg" alt="Black Knee High Boots">
+                </div>
+                <div class="product-info">
+                    <h3>Black Suede Lace-Up Knee-High Boots with Side Zip</h3>
+                    <div class="price">₹1,499 <span class="old-price">₹2,499</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Watches -->
+    <section class="category">
+        <div class="product-grid">
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/smartwatc.jpg" alt="Smart Watch">
+                </div>
+                <div class="product-info">
+                    <h3>Stylish Women's Smart Watch</h3>
+                    <div class="price">₹799 <span class="old-price">₹1,099</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/classicwatch.jpg" alt="Vintage Watch">
+                </div>
+                <div class="product-info">
+                    <h3>Vintage Rectangular Roman Dial Women's Watch (Brown Leather Strap)</h3>
+                    <div class="price">₹999 <span class="old-price">₹1,799</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/expensivewatch.jpg" alt="Luxury Watch">
+                </div>
+                <div class="product-info">
+                    <h3>Elegant Luxury Women's Watch</h3>
+                    <div class="price">₹1,599 <span class="old-price">₹2,199</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/kidswatch.jpg" alt="Kids Watch">
+                </div>
+                <div class="product-info">
+                    <h3>Colorful Kids Watch</h3>
+                    <div class="price">₹899 <span class="old-price">₹1,299</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Bags -->
+    <section class="category">
+        <div class="product-grid">
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/bagpack.jpg" alt="Backpack">
+                </div>
+                <div class="product-info">
+                    <h3>Stylish Everyday Backpack</h3>
+                    <div class="price">₹799 <span class="old-price">₹1,099</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/handpurse.jpg" alt="Ethnic Sling Bag">
+                </div>
+                <div class="product-info">
+                    <h3>Ethnic Woven Sling Bag with Tan Faux-Leather Trim</h3>
+                    <div class="price">₹599 <span class="old-price">₹1,199</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/clutch.jpg" alt="Party Clutch">
+                </div>
+                <div class="product-info">
+                    <h3>Lavie Rose Gold Glitter Party Clutch with Chain</h3>
+                    <div class="price">₹999 <span class="old-price">₹1,799</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+            <div class="product">
+                <div class="product-image">
+                    <img src="images/wallet.jpg" alt="Wallet">
+                </div>
+                <div class="product-info">
+                    <h3>Stylish Women's Wallet</h3>
+                    <div class="price">₹899 <span class="old-price">₹1,299</span></div>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<script src="JavaScript/cloth.js"></script>
+</body>
+</html>
